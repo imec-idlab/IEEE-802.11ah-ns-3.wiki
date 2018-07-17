@@ -51,3 +51,4 @@ Instalation of ns-3
     CXXFLAGS="-std=c++11 -O0 -ggdb -g3" ./waf configure --build-profile=debug --disable-examples --disable-tests
     ./waf
 
+For test, you can run ./ahsim.sh.
